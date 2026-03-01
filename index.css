@@ -1,0 +1,512 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+
+
+
+
+.sociallinks{
+display: flex;
+align-items: center;
+justify-content: space-between;
+width: 90%;
+margin: auto;
+padding: 10px 0px;
+
+background-color:white;
+font-style: oblique;
+font-size: large;
+}
+.link{
+    background-color: white;
+    
+    
+}
+.link .sociallinks {
+    
+}
+.sociallinks ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    
+    
+}
+.sociallinks a{
+    text-decoration: none;
+    color: black;
+}
+.sociallinks button{
+    padding: 10px 20px;
+    background-color: rgb(134, 12, 187);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: medium;
+
+}
+.logo{
+    width: 80px;
+    height: 80px;
+}
+.menu{
+    display: none;
+}
+
+.cantainer{
+
+ /* display: flex;
+justify-content: space-between;
+gap: 20px;
+padding: 10px 30px; */
+display: flex;
+flex: wrap;
+justify-content: center;
+gap: 40px;
+padding-top: 30px;
+
+
+
+}
+.hero{
+   
+}
+.hero ul{
+    list-style: none;
+    
+}
+.hero ul li{
+    padding: 2px;
+}
+.card1{
+
+    width: 250px;
+    height: 100px;
+    border-radius: 50px;
+    background-color: rgb(185, 140, 185);
+    color: black;
+    display: flex;
+
+}
+.img1{
+    border-radius: 50px;
+}
+.btn3{
+    background-color: purple;
+    padding: 5px 10px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:968px) {
+    .logo{
+width: 70px;
+height: 70px;
+
+    }
+    
+    
+    
+          .sociallinks{
+            width: 95%;
+            margin: auto;
+          }
+          .sociallinks ul li a {
+            font-size: 16px;
+          }   
+}
+@media screen and (max-width:768px) {
+    
+    .sociallinks ul{
+        display: none;
+    }
+    .sociallinks{
+        width: 95%;
+        margin: auto;
+    }
+    .logo{
+        width: 70px;
+        height: 70px;
+    }
+    .button{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .menu img{
+        width: 3opx;
+        height: 30px;
+    }
+
+
+}
+.cont{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/072/985/183/small/luxurious-purple-serum-dropper-bottle-gleams-with-elegance-promising-radiant-skin-and-self-care-photo.jpg);
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    display: flex;
+     
+
+    }
+.txt{
+    
+    
+    padding-bottom: 300px;
+    padding-left: 30px;
+    border-radius: 10px;
+    text-align: center;
+    color: rgb(174, 35, 225);
+    background: rgba(red, green, blue, alpha);
+}
+.btn1{
+    
+        background-color: blueviolet;
+        color: white;
+        padding: 10px 10px;
+        border-radius: 10px;
+        border: none;
+
+}
+.cont1{
+display: flex;
+gap: 10px;
+padding-left: 20px;
+padding-top: 50px;
+
+}
+.h1{
+    color: black;
+    font-weight: 20px;
+}
+.h2{
+    color: rgb(119, 16, 215);
+    font-weight: 10px;
+    
+}
+
+.cont2{
+display: flex;
+flex: wrap;
+gap: 20px;
+justify-content: center;
+}
+.card5{
+
+color: black;
+border-radius: 5px;
+width: 300px;
+height: 500px;
+text-align: center;
+align-items: center;
+border: 3px solid purple;
+
+
+}
+.btn7{
+    background-color: purple;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 10px;
+    border: none;
+}
+.content1{
+    display: flex;
+gap: 40px;
+justify-content: center;
+padding-top: 50px;
+text-align: center;
+}
+.conte{
+ width: 600px;
+ height: 450px;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+ border-radius: 15px;
+ 
+
+ 
+    background-image: url(https://cdn.shopify.com/s/files/1/0071/6197/0758/files/shutterstock_1416346496_1024x1024.jpg?v=1594210464);
+}
+
+.conte1{
+background-image: url(https://plus.unsplash.com/premium_photo-1661490025820-ce090e391627?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+width: 600px;
+height: 450px;
+padding-right: 20px;
+background-repeat: no-repeat;
+background-size: cover;
+text-align: end;
+border-radius: 15px;
+
+}
+.btn8{
+    background-color: purple;
+    padding: 10px 10px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+}
+.cont3{
+    display:flex ;
+    gap: 20px;
+    
+    justify-content: center;
+    
+    flex: wrap;
+
+}
+.img5{
+    border-radius: 5px;
+}
+.footer{
+    background-color: plum;
+    width: 100%;
+    height: 400px;
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.footer1{
+    text-align: center;
+    font-style: oblique;
+}
+.quicklinks ul li a{
+    text-decoration: none;
+    color:black ;
+font-style: normal;
+list-style: none;
+font-size: large;
+}
+.quicklinks{
+    text-align: center;
+    font-style: oblique;
+}
+.location{
+    text-align: center;
+    font-style: oblique;
+}
+
+.srch{
+    
+}
+.btn9{
+    padding: 10px;
+    color: black;
+    border: none;
+    background-color: purple;
+    
+    border-radius: 5px;
+
+}
+.srch input{
+    color: black;
+    border-radius: 5px;
+    background-color: rgb(238, 183, 238);
+    padding: 10px 10px;
+}
+.srch{
+    align-items: center;
+    text-align: center;
+    text-align: center;
+    font-style: oblique;
+}
+.fot{
+    
+    width: 100%;
+    color:black;
+    height: 20px;
+    align-items: first baseline;
+    text-align: center;
+    font-style: italic;
+    padding-top: -60px;
+}
+
+@media screen  and (max-width:1024px){
+   .txt{
+    font-size: medium;
+    padding-left: 130px;
+
+   } 
+   .cont2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-left: 140px;
+    justify-content: center;
+   }
+   .card5{
+    margin-left: 0;
+   }
+   .cont3{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-left: 140px;
+    justify-content: center;
+   }
+   .cantainer{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+    margin-left: 140px;
+   }
+    .cont{
+        background-size: cover;
+        background-position: top;
+    }
+}
+@media screen and (max-width:768px) {
+  .txt{
+    font-size: small;
+    padding-right: 120px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+      }
+      .cont{
+        width:100% ;
+        background-position: top;
+        background-size: contain;
+        min-height: 300px;
+        
+        background-size: cover;
+      }
+  .cont2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+  }
+  .card5{
+    margin-left: 0;
+  }
+  .cont3{
+    /* gap: 20px; */
+    /* display:grid; */
+    /* grid-template-columns: repeat(2,1fr); */
+    /* margin-left: 40px; */
+    /* padding-right: 120px; */
+    /* justify-content: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+  }
+  .cantainer{display: flex;flex-direction: column;justify-content: center;align-items: center;margin: 0;}
+  .content1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer {
+    background-color: plum;
+    width: 100%;
+    /* height: 400px; */
+    display: flex;
+    height: 600px;  
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    font-size: small;
+}
+.conte {
+    width: 100%;
+    height: 450px;}
+
+    .conte1 {
+    width: 100%;
+    height: 450px;
+    padding-right: 0;
+    text-align: center;
+    border-radius: 0;
+}
+
+    }
+
+    
+/* 
+@media screen  and (max-width:425px){
+    .cont{
+        font-size: small;
+        
+        
+    }
+    .cantainer{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: center;
+        
+        
+    }
+        .cont2{
+        display: grid;
+        grid-template-columns: repeat(1,2fr);
+        justify-content: center;
+        
+        
+    }
+    .card5{
+        margin-left: 0;
+    }
+    .cont3{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: center;
+        
+        margin-left: 200px;
+    }
+} */
+
+/* @media screen and (max-width:425px){
+    .cont2{
+        display:grid ;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: center;
+    }
+    .cantainer{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: center;
+        margin-left: 40px;
+    }
+} */
+/* @media screen and (max-width:320px){
+    .cantainer{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: center;
+    }
+    .cont2{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: center;
+    }
+    .cont3{
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: center;
+    }
+    .cont{
+
+    }
+
+} */

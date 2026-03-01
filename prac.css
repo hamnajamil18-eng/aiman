@@ -1,0 +1,72 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#3b245c;
+    color:white;
+}
+
+/* About Section */
+.about-section{
+    min-height:100vh;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.about-section h1{
+    font-size:48px;
+    margin-bottom:50px;
+}
+
+.about-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#5b4277;
+    width:350px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.card h2{
+    margin-bottom:20px;
+}
+
+.card p{
+    font-size:15px;
+    line-height:1.6;
+}
+
+/* Team Section */
+.team{
+    margin-top:80px;
+}
+
+.team h2{
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+.team-members{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.member{
+    background:#5b4277;
+    padding:25px;
+    border-radius:15px;
+    width:200px;
+}
+
+.member img{
+    width:100%;
+    border-radius:50%;
+    margin-bottom:15px;
+}
